@@ -50,3 +50,8 @@ Edit `~/.profile` and add the following lines:
     SHELL=/bin/bash
     export SHELL
     exec $SHELL
+
+## How to determine the package a particular file belongs to
+
+    /usr/sbin/pkgchk -l -p /usr/bin/env
+
