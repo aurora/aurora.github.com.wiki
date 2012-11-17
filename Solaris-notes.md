@@ -55,3 +55,6 @@ Edit `~/.profile` and add the following lines:
 
     /usr/sbin/pkgchk -l -p /usr/bin/env
 
+## How to display processor information
+
+    /usr/sbin/psrinfo [-v]
