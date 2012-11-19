@@ -1,6 +1,6 @@
 This are some notes for configuring a Irix box collected from various sources.
 
-## Howto make <backspace> and <del> work
+## Howto make \<backspace\> and \<del\> keys work
 
 Edit ~/.profile and add the following lines:
 
