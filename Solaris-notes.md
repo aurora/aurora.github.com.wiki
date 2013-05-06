@@ -58,3 +58,15 @@ Edit `~/.profile` and add the following lines:
 ## How to display processor information
 
     /usr/sbin/psrinfo [-v]
+
+## How to speed-up ssh login
+
+Edit the file /etc/ssh/sshd_config and add the following lines:
+
+    LookupClientHostnames no
+    GSSAPIAuthentication no
+
+Than restart ssh daemon:
+
+    svcadm restart network/ssh
+
