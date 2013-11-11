@@ -70,3 +70,12 @@ Than restart ssh daemon:
 
     svcadm restart network/ssh
 
+## How to enable Port Forwarding
+
+Edit the file /etc/ssh/sshd_config and enable port forwarding:
+
+    AllowTcpForwarding yes
+
+Than restart ssh daemon:
+
+    svcadm restart network/ssh
