@@ -1,6 +1,6 @@
 # DWH B00
 
-Some notes (in german) for my dishwasher IKEA whirlpool DWH B00. I can't made be responsable for any damage this might cause ...
+Some notes (in german) for my dishwasher IKEA Whirlpool DWH B00. I can't made be responsable for any damage this might cause ...
 
 ## Vorbemerkung
 
@@ -17,7 +17,7 @@ Manchmal muss man die Maschine nach dem Wiedereinschalten evtl. resetten, z.b. b
 
 ### Fehler Codes
 
-Die Fehlercodes lassen sich ermitteln, indem man die blinkende LED des Startknopfes beobachtet. Die LED blinkt einige Male und legt dann eine Pause ein um anschliessend den Code zu wiederholfen.
+Die Fehlercodes lassen sich ermitteln, indem man die blinkende LED des Startknopfes beobachtet. Die LED blinkt einige Male und legt dann eine Pause ein um anschliessend den Code zu wiederholen.
 
 ## Code 11
 
