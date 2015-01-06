@@ -15,6 +15,10 @@ Bei jeglichen Arbeiten an der Spülmaschine:
 
 Manchmal muss man die Maschine nach dem Wiedereinschalten evtl. resetten, z.b. bei ständigem Blinken des Startknopfes. Dazu Programm und Startknopf gleichzeitig 4 Sekunden lang drücken (Maschine piepst evtl. und Programm-LED läuft bis zur Vorwäsche durch).
 
+### Fehler Codes
+
+Die Fehlercodes lassen sich ermitteln, indem man die blinkende LED des Startknopfes beobachtet. Die LED blinkt einige Male und legt dann eine Pause ein um anschliessend den Code zu wiederholfen.
+
 ## Code 11
 
 Spülmaschine hat Probleme mit der Wasserzufuhr.
