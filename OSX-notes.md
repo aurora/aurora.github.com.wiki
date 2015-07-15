@@ -12,11 +12,15 @@ The alias can be removed with the following command:
 
 ## How to flush DNS cache
 
-Before Mac OS X 10.10:
+Mac OS X <= 10.6:
 
     dscacheutil -flushcache
 
-Apparently this was changed in OSX 10.10, because the above method does not work anylonger for me. Use the following instead:
+Mac OS X > 10.6, < 10.10, >= 10.10.4
+
+    sudo killall -HUP mDNSResponder
+
+Mac OS X >= 10.10, < 10.10.4
 
     sudo discoveryutil udnsflushcaches
 
